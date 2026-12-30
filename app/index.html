@@ -782,8 +782,8 @@ function loginScreen(sb){return new Promise(done=>{
   $l("lf").onsubmit=async ev=>{ev.preventDefault();const e=$l("le").value.trim(),p=$l("lp").value;$l("lgo").disabled=true;msg(mode=="up"?"Creating your account…":"Signing in…");
     try{if(mode=="up"){const sx="";
         const{data,error}=await sb.auth.signUp({email:e,password:p,options:{data:Object.assign({name:$l("ln").value.trim(),style:sx,tips:$l("ltc").checked,tips_at:$l("ltc").checked?new Date().toISOString():null},(()=>{try{const r=localStorage.getItem("repora_ref");return r&&/^[0-9a-f]{10}$/.test(r)?{ref:r}:{}}catch(e){return{}}})(),(()=>{try{const q=JSON.parse(localStorage.getItem("repora_quiz")||"null");return q&&q.goal?{quiz:{goal:String(q.goal).slice(0,10),exp:String(q.exp||"").slice(0,10),days:String(q.days||"").slice(0,2),where:String(q.where||"").slice(0,6),time:String(q.time||"").slice(0,3)}}:{}}catch(e){return{}}})()),emailRedirectTo:location.origin+location.pathname}});
-        if(error)throw error;if(data.session){o.remove();done(data.session);return}msg("Almost done – open the email we just sent and tap the link, then sign in here.");setMode("in")}
-      else{const{data,error}=await sb.auth.signInWithPassword({email:e,password:p});if(error)throw error;o.remove();done(data.session);return}}
+        if(error)throw error;if(data.session){try{document.activeElement&&document.activeElement.blur()}catch(e){}o.remove();document.documentElement.classList.remove("kb");done(data.session);return}msg("Almost done – open the email we just sent and tap the link, then sign in here.");setMode("in")}
+      else{const{data,error}=await sb.auth.signInWithPassword({email:e,password:p});if(error)throw error;try{document.activeElement&&document.activeElement.blur()}catch(e){}o.remove();document.documentElement.classList.remove("kb");done(data.session);return}}
     catch(err){msg(/confirm/i.test(err.message||"")?"Please confirm your email first (check your inbox).":/invalid/i.test(err.message||"")?"Email or password is wrong.":(err.message||"Something went wrong – try again."))}
     $l("lgo").disabled=false}})}
 function applyStyle(st){if(st!="boy"&&st!="girl")return;const was=document.documentElement.dataset.mode;document.documentElement.dataset.mode=st;
@@ -1549,7 +1549,9 @@ $("exs").addEventListener("change",e=>{const row=e.target.closest(".set");if(!ro
 // ---------- phones: hide the bottom bar while the keyboard is open ----------
 {const isTxt=el=>el&&el.matches&&el.matches('input:not([type=radio]):not([type=checkbox]):not([type=range]):not([type=file]),textarea,select');
  document.addEventListener("focusin",e=>{if(isTxt(e.target)&&innerWidth<=700)document.documentElement.classList.add("kb")});
- document.addEventListener("focusout",()=>setTimeout(()=>{if(!isTxt(document.activeElement))document.documentElement.classList.remove("kb")},120))}
+ document.addEventListener("focusout",()=>setTimeout(()=>{if(!isTxt(document.activeElement))document.documentElement.classList.remove("kb")},120));
+ const kbChk=()=>{if(!isTxt(document.activeElement))document.documentElement.classList.remove("kb")};
+ if(window.visualViewport)visualViewport.addEventListener("resize",()=>setTimeout(kbChk,150));document.addEventListener("pointerdown",()=>setTimeout(kbChk,150),true)}
 // ---------- session bar: elapsed time + Finish ----------
 const setHH=()=>{const h=document.querySelector("header");if(h)document.documentElement.style.setProperty("--hh",h.offsetHeight+"px")};addEventListener("resize",setHH);setTimeout(setHH,0);try{new ResizeObserver(setHH).observe(document.querySelector("header"))}catch(e){setTimeout(setHH,1500)}
 const WB={start:0,left:0};const fmtEl=ms=>{const m=Math.floor(ms/60000),sx=Math.floor(ms/1000)%60;return m>=60?`${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}:${String(sx).padStart(2,"0")}`:`${m}:${String(sx).padStart(2,"0")}`};

@@ -2,6 +2,7 @@
 <html lang="en" data-role="loading">
 <head>
 <meta name="robots" content="noindex,nofollow">
+<script>window.__SRI={"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js": "sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p", "https://cdn.jsdelivr.net/npm/@zxing/browser@0.1.5/umd/zxing-browser.min.js": "sha384-ylLhng89kD62+PVK1cjm4rAYg69zDlGrbbSfAE2Eb8Xqf8RoAQCMcRoUXZh7pAPC", "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js": "sha384-/1qUCSGwTur9vjf/z9lmu/eCUYbpOTgSjmpbMQZ1/CtX2v/WcAIKqRv+U1DUCG6e"}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pocket Size Trainer – the personal trainer that fits in your pocket</title>
@@ -189,6 +190,43 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 @keyframes tp{from{left:0}to{left:calc(100% - 3px)}}
 .exn{font-size:15px;margin:4px 0 8px;color:var(--mut)}
 @media(max-width:480px){.mm{grid-template-columns:minmax(0,1fr)}.mm svg{max-height:220px}}
+#rhero .rh-k{font-size:13px;text-transform:uppercase;letter-spacing:.07em;font-weight:800;opacity:.7;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#rhero .rh-back{font:inherit;font-size:14px;font-weight:700;text-transform:none;letter-spacing:0;background:var(--pan);border:2px solid var(--ink);color:var(--ink);border-radius:999px;cursor:pointer;padding:0 14px;min-height:44px;margin-left:auto}
+#rhero .rh-sub{margin:2px 0 0;font-size:16px;line-height:1.35}
+#rhero .rhex{margin-top:10px;border-top:1px solid var(--line)}
+#rhero .rhex>summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px;color:var(--ink)}
+#rhero .rhex>summary::-webkit-details-marker{display:none}
+#rhero .rhex>summary span{transition:transform .2s}#rhero .rhex[open]>summary span{transform:rotate(90deg)}
+#rhero .rhex ol{margin:0 0 4px;padding-left:22px;display:grid;gap:8px}
+#rhero .rhex li b{display:block;font-size:15px;font-weight:700}#rhero .rhex li span{font-size:14px;opacity:.85}
+#rhph{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);flex-wrap:nowrap;gap:8px;align-items:center}
+#rhph label{font-weight:700;font-size:15px;flex:none}#rhph select{min-height:44px;font-size:16px;flex:none}#rhph .note{flex:1;margin:0;font-size:14px;line-height:1.3;color:var(--ink);opacity:.8;min-width:0}
+#rhero h2{font-size:32px;line-height:1.1;margin:4px 0 4px;display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}
+#rhero h2 i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--gc)}
+#rhero .rh-go{width:100%;min-height:58px;font-size:19px;margin-top:14px}
+#gpick.dstrip{gap:3px;margin-left:-10px;margin-right:-10px}
+#gpick.dstrip.big button{min-height:84px;padding:6px 0 5px;justify-content:flex-start;gap:2px}
+#gpick.dstrip.big b{font-size:15px}
+#gpick small,#gpick em{display:none}
+#gpick .rsh{font-size:12.5px;font-weight:700;line-height:1.15;text-align:center;white-space:pre-line;padding:0 1px;max-width:100%;overflow:hidden}
+#gpick .rtd{font-size:10.5px;letter-spacing:0 !important;margin-top:auto !important;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:var(--red);margin-top:1px}
+#gpick button.on .rtd{color:var(--bg)}
+#gpick button::after{display:none}
+#gpick button.dn .rsh{color:var(--red)}#gpick button.on.dn .rsh{color:var(--bg)}
+#rhwk{font-size:16px;font-weight:700;opacity:.75}
+@media(max-width:380px){#rhph{flex-wrap:wrap}#rhph .note{flex-basis:100%}}
+#gpick button.rest{opacity:1;border-top-color:var(--line)}
+#gpick button.rest .rsh{font-weight:600;opacity:.8}
+#gpick button.rest::after{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor;opacity:.6}
+#gpick button.on{background:var(--ink);color:var(--bg);border-color:var(--ink);opacity:1}
+#gpick button.on::after{background:var(--gc);box-shadow:0 0 0 2px var(--bg)}
+#rhist>summary{list-style:none;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:700;font-size:17px;min-height:56px}
+#rhist>summary::-webkit-details-marker{display:none}
+#rhist>summary .note{font-weight:500;font-size:13px;flex:1;text-align:right}
+#rhist>summary .rhchev{font-size:22px;transition:transform .2s}
+#rhist[open]>summary .rhchev{transform:rotate(90deg)}
+#gcal .gcal .tag{font-size:0;width:10px;height:10px;padding:0;border-radius:50%;margin-top:4px}
+#gcal .gcal .plan{display:none}
 .rlogo span{white-space:nowrap}@media(max-width:360px){.rlogo span{font-size:.8em}}html[data-mode=pro] .bigw{color:#05875A!important}html[data-mode=pro] .pace{color:#076B4A!important}:focus-visible{outline:3px solid #12B886;outline-offset:2px}</style>
 <style>
 /* who is using it: owner sees everything; a guest (or while loading) sees Water + Food only */
@@ -576,7 +614,7 @@ html:not([data-role=owner]) nav button.fon{display:flex!important}
 
 <section id="v-gym" hidden>
   <div id="gcal">
-    <div class="card"><h2 style="font-size:28px;margin-bottom:2px">Start a workout</h2><p class="note" style="margin:0 0 8px">Tap a day to start it.</p><div class="dstrip big" id="gpick"></div><div class="gpick" id="gxtra" style="margin-top:8px"></div>
+    <div class="card"><h2 style="font-size:20px;margin-bottom:2px">This week</h2><p class="note" style="margin:0 0 8px">Tap a day to see its workout.</p><div class="dstrip big" id="gpick"></div><div class="gpick" id="gxtra" style="margin-top:8px"></div>
       <div class="row" style="margin-top:8px"><label for="wph">Phase</label><select id="wph"><option value="1">Phase 1</option><option value="2">Phase 2</option></select><span class="note" id="gphn"></span></div></div>
     <div class="card"><div class="row" style="justify-content:space-between;align-items:center"><button class="b ghost" id="gprev" aria-label="Previous month">‹</button><h2 id="gmon" style="font-size:26px;margin:0"></h2><button class="b ghost" id="gnext" aria-label="Next month">›</button></div>
       <div class="gcal" id="ggrid" style="margin-top:10px"></div><p class="note" id="gstat" style="margin:8px 0 0"></p></div>
@@ -763,7 +801,7 @@ let db=null, cache={}, loaded={}, last={}, timers={}, PLAN=null;
 // Row Level Security rules in supabase/setup.sql: people can only read/write their own rows; the owner can read clients.
 const SB_URL="https://elxpgiggxoeuuswlindd.supabase.co",SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVseHBnaWdneG9ldXVzd2xpbmRkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg1MDk1ODQsImV4cCI6MjExNDA4NTU4NH0.gOPJWlWpb0QNGKhV2XMk7s40hN-u_jKw26ZZ7qviwxs";
 const SB_LIB="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js";
-function sbLoad(){return new Promise((ok,no)=>{if(window.supabase&&window.supabase.createClient){ok();return}const s=document.createElement("script");s.src=SB_LIB;s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+function sbLoad(){return new Promise((ok,no)=>{if(window.supabase&&window.supabase.createClient){ok();return}const s=document.createElement("script");s.src=SB_LIB;s.integrity=window.__SRI[SB_LIB];s.crossOrigin="anonymous";s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
 function loginScreen(sb){return new Promise(done=>{
   const o=document.createElement("div");o.id="login";
   o.innerHTML=`<div class="lbox" role="dialog" aria-label="Sign in"><h2 style="margin:0 0 4px;font-size:30px">Pocket Size Trainer</h2><p class="note" style="margin:0 0 12px" id="lsub">Sign in to keep your water and food on every phone.</p>
@@ -1778,7 +1816,7 @@ function foodInit(){renderMyf();loadMyf();if(fInit)return;fInit=true;
   $("fscan").onclick=scanOpen}
 // ----- barcode scanner (public website: live camera) -----
 const ZX="https://cdn.jsdelivr.net/npm/@zxing/browser@0.1.5/umd/zxing-browser.min.js";
-function loadScript(u){return new Promise((ok,no)=>{if(document.querySelector(`script[src="${u}"]`)&&window.__ls&&window.__ls[u]){ok();return}const s=document.createElement("script");s.src=u;s.onload=()=>{(window.__ls=window.__ls||{})[u]=1;ok()};s.onerror=no;document.head.appendChild(s)})}
+function loadScript(u){return new Promise((ok,no)=>{if(document.querySelector(`script[src="${u}"]`)&&window.__ls&&window.__ls[u]){ok();return}const s=document.createElement("script");s.src=u;if(window.__SRI[u]){s.integrity=window.__SRI[u];s.crossOrigin="anonymous"}s.onload=()=>{(window.__ls=window.__ls||{})[u]=1;ok()};s.onerror=no;document.head.appendChild(s)})}
 let scStream=null,scTimer=null,scCtl=null,scBusy=false;
 function scanStop(){clearInterval(scTimer);scTimer=null;try{scCtl&&scCtl.stop()}catch(e){}scCtl=null;if(scStream){scStream.getTracks().forEach(t=>t.stop());scStream=null}const o=$("scan");if(o)o.hidden=true}
 async function scanGot(code){if(scBusy)return;scBusy=true;scanStop();try{navigator.vibrate&&navigator.vibrate(80)}catch(e){}
@@ -2543,11 +2581,58 @@ function wkOf(d){if(!d)return null;const c={},ex={};let n=0,vol=0;
     const g=p[1],name=p.slice(2,-1).join("|");n++;vol+=(+s.w||0)*(+s.r||0);c[g]=(c[g]||0)+1;(ex[name]=ex[name]||[]).push(s)}
   if(!n)return null;const gs=Object.keys(c).sort((a,b)=>c[b]-c[a]);
   return {g:gs.find(x=>x!="abs")||gs[0],abs:!!c.abs&&gs.length>1,n,vol,ex}}
-async function loadCal(){if(GV.got||GV.busy||!db)return;GV.busy=true;
-  try{const q=await db.collection("days").get();for(const x of q.docs){const id=x.id??(x.ref&&x.ref.id);if(id)GV.data[id]=x.data()}GV.got=true}catch(e){}
-  GV.busy=false;if(view=="gym"&&GV.mode=="cal")renderCal()}
+async function loadCal(){if(GV.got||GV.busy||!db||Date.now()-(GV.failAt||0)<30000)return;GV.busy=true;
+  try{const q=await db.collection("days").get();for(const x of q.docs){const id=x.id??(x.ref&&x.ref.id);if(id)GV.data[id]=x.data()}GV.got=true}catch(e){GV.failAt=Date.now()}
+  GV.busy=false;if(GV.got&&view=="gym"&&GV.mode=="cal")renderCal()}
+// ---------- Pocket Size Trainer only (2 Jan 2027): simpler Workout tab ----------
+// One "Today" card with a single Start button first; Mon–Sun row shows day + colour dot (no squashed names; tap = preview
+// that day in the card); calendar, day history and phase tucked into one "History & calendar" section (closed by default).
+let RH=null;
+const RFULL={Mon:"Monday",Tue:"Tuesday",Wed:"Wednesday",Thu:"Thursday",Fri:"Friday",Sat:"Saturday",Sun:"Sunday"};
+function rhSetup(){const gc=$("gcal");if(!gc||$("rhero"))return;
+  const hero=document.createElement("div");hero.className="card";hero.id="rhero";hero.setAttribute("aria-live","polite");gc.prepend(hero);
+  const cards=[...gc.children].filter(c=>c.classList.contains("card")&&c.id!="rhero");
+  const det=document.createElement("details");det.id="rhist";
+  det.innerHTML=`<summary class="card"><span>📅 History &amp; calendar</span><span class="note" id="rhsum"></span><span class="rhchev" aria-hidden="true">›</span></summary>`;
+  const calCard=$("ggrid").closest(".card"),dayCard=$("gday"),phRow=$("wph").closest(".row");
+  gc.appendChild(det);det.appendChild(calCard);det.appendChild(dayCard);
+  const body=document.createElement("div");body.id="rhbody";hero.appendChild(body);phRow.id="rhph";hero.appendChild(phRow);
+  $("wph").addEventListener("change",()=>setTimeout(repHero,0));
+  $("gpick").onclick=e=>{const b=e.target.closest("button[data-day]");if(!b)return;RH=b.dataset.day==dayKey()?null:b.dataset.day;repHero();$("rhero").scrollIntoView({behavior:"smooth",block:"nearest"})};
+  det.addEventListener("toggle",()=>{if(det.open)renderCal()})}
+function rShort(w){const t=String(w||"").replace(/\(.*?\)/g,"").trim().split(/[\s+&]+/).filter(Boolean);if(!t.length)return"";
+  const suf=t.length>1&&t[t.length-1].length==1?t[t.length-1].toUpperCase():"";const AB={upper:"Up",lower:"Low",shoulders:"Shldr",shoulder:"Shldr",full:"Full",chest:"Chest",back:"Back",legs:"Legs",leg:"Legs",arms:"Arms",push:"Push",pull:"Pull",glutes:"Glute",core:"Core",abs:"Abs",cardio:"Cardio",hams:"Hams",quads:"Quads"};
+  let b=t[0].toLowerCase();b=AB[b]||(b.charAt(0).toUpperCase()+b.slice(1,5));return b+(suf?"\n"+suf:"")}
+function repHero(){if(GV.mode!="cal"||!$("gcal"))return;rhSetup();
+  const tk=dayKey(),sel=RH||tk,isT=sel==tk,due=isT?dueToday():{w:PLAN.split[sel]||"",from:null},w=due.w;
+  const ph=($("wph")&&$("wph").value)||phase(),td=dayData(ds(today())),tw=wkOf(td),ex=((PLAN.program[ph]||PLAN.program[1]||{})[w]);
+  const exl=Array.isArray(ex)?ex:[],nEx=exl.length;
+  const st=isT&&w&&tw&&tw.g==w?(td&&td.fin==tw.g?"done":"cont"):"";
+  let h=`<div class="rh-k">${isT?"Today":RFULL[sel]}${isT?"":` <button type="button" class="rh-back" id="rhback">← Back to today</button>`}</div>`;
+  if(w){h+=`<h2 style="--gc:${gCol(w)}"><i aria-hidden="true"></i>${esc(gCap(w))}</h2>`;
+    if(due.from)h+=`<p class="note" style="margin:0">Carried over from ${esc(due.from)}</p>`;
+    if(nEx)h+=`<details class="rhex"><summary>See the ${nEx} exercise${nEx>1?"s":""} <span aria-hidden="true">›</span></summary><ol>${exl.map(e=>{const sets=Array.isArray(e[1])?e[1]:[];return `<li><b>${esc(e[0])}</b><span>${sets.length} set${sets.length==1?"":"s"}${sets.length?" × "+esc(String(sets[sets.length-1])):""}</span></li>`}).join("")}</ol></details>`;
+    h+=`<button class="b red rh-go" id="rhgo" type="button">${st=="done"?"✓ Done today – open it":st=="cont"?`Continue · ${tw.n} set${tw.n>1?"s":""} done`:isT?"▶ Start workout":`▶ Start ${esc(gCap(w))} today`}</button>`}
+  else{const i=WEEK.indexOf(sel);let nd="",nw="";for(let j=1;j<=7;j++){const d=WEEK[(i+j)%7];if(PLAN.split[d]){nd=d;nw=PLAN.split[d];break}}
+    h+=`<h2>Rest day 😌</h2><p class="rh-sub">Resting is part of the plan – it's when your muscles grow.</p><p class="note" style="margin:4px 0 0">${nw?`Next workout: ${RFULL[nd]} · ${esc(gCap(nw))}`:"No workouts in your plan yet – add them in Plan."}</p>`;
+    if(nw)h+=`<button class="b ghost rh-go" id="rhgo" type="button">Or train now: ${esc(gCap(nw))}</button>`}
+  $("rhbody").innerHTML=h;
+  $("gphn").textContent=phase()=="1"?`You're in week ${week()} of ${PLAN.phaseWeeks}. Phase 2 (harder) starts week ${+PLAN.phaseWeeks+1}.`:`Week ${week()} · you're in the harder stage now.`;
+  const go=$("rhgo");if(go)go.onclick=()=>{const v=w||(()=>{const i=WEEK.indexOf(sel);for(let j=1;j<=7;j++){const d=WEEK[(i+j)%7];if(PLAN.split[d])return PLAN.split[d]}return""})();if(v)openWorkout(v,w?sel:"")};
+  const bk=$("rhback");if(bk)bk.onclick=()=>{RH=null;repHero()};
+  const ti=WEEK.indexOf(tk),t0=today();let nPl=0,nDn=0;
+  for(const b of $("gpick").querySelectorAll("button[data-day]")){const i=WEEK.indexOf(b.dataset.day),dt=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+i-ti),dd=i<=ti?dayData(ds(dt)):null,dn=!!(dd&&(dd.fin||(dd.sets&&Object.keys(dd.sets).length)));
+    if(b.dataset.w)nPl++;if(dn)nDn++;b.classList.toggle("dn",dn)}
+  const hw=$("gpick").parentElement.querySelector("h2");if(hw){let sp=$("rhwk");if(!sp){sp=document.createElement("span");sp.id="rhwk";hw.appendChild(sp)}sp.textContent=nPl?` · ${nDn} of ${nPl} done`:""}
+  for(const b of $("gpick").querySelectorAll("button[data-day]")){const on=b.dataset.day==sel;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);
+    b.setAttribute("aria-label",RFULL[b.dataset.day]+(b.dataset.day==tk?" (today)":"")+": "+(b.dataset.w?gCap(b.dataset.w):"rest day"));b.removeAttribute("aria-current");
+    let sp=b.querySelector(".rsh");if(!sp){sp=document.createElement("span");sp.className="rsh";b.querySelector("b").after(sp)}sp.textContent=(b.classList.contains("dn")?"✓ ":"")+(b.dataset.w?rShort(b.dataset.w):"Rest");
+    let tg=b.querySelector(".rtd");if(b.dataset.day==tk&&!tg){tg=document.createElement("span");tg.className="rtd";tg.textContent="Today";b.appendChild(tg)}}
+  if(GV.failAt&&!GV.got)$("gstat").textContent="Couldn't load your history – check your internet. Trying again in a moment.";
+  const s=$("gstat").textContent;$("rhsum").textContent=/^This month: /.test(s)?s.replace(/^This month: /,"").replace(/ · .*/,"")+" this month":/^No workouts logged/.test(s)?"0 this month":""}
+
 function planFor(dt){return PLAN.split[DAYS[dt.getDay()]]||""}
-function renderCal(){
+function renderCal(){setTimeout(repHero,0);
   if(!GV.m){const t=today();GV.m=new Date(t.getFullYear(),t.getMonth(),1)}
   if(!GV.sel)GV.sel=ds(today());
   loadCal();
